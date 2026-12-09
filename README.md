@@ -28,7 +28,7 @@ AgentHub is a self-contained, multi-agent AI collaboration platform built with *
 ### 1. Clone and Configure
 
 ```bash
-git clone https://github.com/<Chirannn>/agenthub.git
+git clone https://github.com/Chirannn/agenthub.git
 cd agenthub
 cp .env.example .env
 ```
